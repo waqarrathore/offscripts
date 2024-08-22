@@ -1,4 +1,4 @@
-this collection of bash scripts are for automating to  some extent the process of updating a offlin/air gapped debian based host
+this collection of bash scripts are for automating to some extent the process of updating a offline/air gapped debian based host utilising the apt-offline utlity.
 
 00-init.sh - creates a folder structure into which folders and files are created. (run on both online and offline, only if the structure is not inplace)
 
