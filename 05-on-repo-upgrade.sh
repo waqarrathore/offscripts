@@ -8,9 +8,9 @@
 # creates variable to generate date based file/folder names
 now=$(date +"%d%m%Y")
 # remove old files/folders
-rm -rf /opt/offline-updates/upgrade/upgrade_*
+sudo rm -rf /opt/offline-updates/upgrade/upgrade_*
 # create a folder structure to store the upgraded files
-mkdir -p /opt/offline-updates/upgrade/upgrade_$[now]/deb
+sudo mkdir -p /opt/offline-updates/upgrade/upgrade_$[now]/deb
 # copy the upgrade sig file from the offline host from 
 # a staging folder on the online host called offsigfiles
 cp $HOME/offsigfiles/upgrade_$[now].sig /opt/offline-updates/upgrade/upgrade_$[now]/
