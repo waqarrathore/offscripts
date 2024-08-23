@@ -10,11 +10,11 @@ now=$(date +"%d%m%Y")
 # remove previous file and folder
 sudo rm -rf /opt/offline-updates/update/update_*
 # create a new folder based on today's date for the update sig file
-sudo mkdir -p /opt/offline-updates/update/update_$[now]
+sudo mkdir -p /opt/offline-updates/update/update_$((now))
 # generate a sig file with today's date as part of the file name.
-sudo apt-offline set /opt/offline-updates/update/update_$[now]/update_$[now].sig --update
+sudo apt-offline set /opt/offline-updates/update/update_$((now))/update_$((now)).sig --update
 sudo chmod -R 777 /opt/offline-updates
 echo move the sig file in the staging folder offsigfiles on the online server. 
 echo then execute the 02-on-repo-update.sh on the online server
 
-# scp /opt/offline-updates/update/update_$[now]/update_$[now].sig svc_mgmt@192.168.70.190:$HOME/offsigfiles/
+# scp /opt/offline-updates/update/update_$((now))/update_$((now)).sig svc_mgmt@192.168.70.190:$HOME/offsigfiles/
