@@ -15,6 +15,6 @@ sudo mkdir -p /opt/offline-updates/update/update_$((now))
 sudo apt-offline set /opt/offline-updates/update/update_$((now))/update_$((now)).sig --update
 sudo chmod -R 777 /opt/offline-updates
 echo move the sig file in the staging folder offsigfiles on the online server. 
-echo then execute the 02-on-repo-update.sh on the online server
+echo ;then execute the 02-on-repo-update.sh on the online server
 
 # scp /opt/offline-updates/update/update_$((now))/update_$((now)).sig svc_mgmt@192.168.70.190:$HOME/offsigfiles/
