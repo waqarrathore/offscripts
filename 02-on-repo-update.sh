@@ -17,5 +17,5 @@ sudo mkdir -p /opt/offline-updates/update/update_$((now))/deb
 sudo cp "$HOME"/offsigfiles/update_$((now)).sig /opt/offline-updates/update/update_$((now))/
 # execute the apt-offline command to pull updates in the deb folder
 sudo apt-offline get -d /opt/offline-updates/update/update_$((now))/deb /opt/offline-updates/update/update_$((now))/update_$((now)).sig
-echo 'copy the deb folder into the offline host folder structure and execute the 03-off-imp-repo.sh on the offline host
+echo 'copy the deb folder into the offline host folder structure and execute the 03-off-imp-repo.sh on the offline host'
 #scp -r /opt/offline-updates/update/update_$((now))/deb svc_mgmt@192.168.70.191:/opt/offline-updates/update/update_$((now))/
