@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 ######################################################
 # this script uses apt-offline to use a sig file     #
 # generated on a offline host to pull a repo update  #

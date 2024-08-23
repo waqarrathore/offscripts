@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 ####################################################
 # this script uses apt-offline to generate         #
 # a upgrade  sig for apt repos  of a offline       #

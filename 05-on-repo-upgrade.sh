@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 ####################################################
 # this script uses apt-offline to generate         #
 # the upgrade apt repos files for a offline        #

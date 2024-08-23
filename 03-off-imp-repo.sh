@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 ####################################################
 # this script uses apt-offline to install updates  #
 # a for apt repos  of a offline                    #
