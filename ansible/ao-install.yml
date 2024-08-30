@@ -1,7 +1,0 @@
-- hosts: all
-  become: yes
-  tasks:
-    - name: apt update and install apt-offline
-      ansible.builtin.apt:
-        name: apt-offline
-        update_cache: yes

@@ -1,7 +1,0 @@
-[offline]
-offbox ansible_host=192.168.70.191 ansible_user=svc_mgmt ansible_become_pass=wyzyidmay
-[online]
-onbox ansible_host=192.168.70.190 ansible_user=svc_mgmt ansible_become_pass=wyzyidmay
-
-[all:vars]
-ansible_python_interpreter=/usr/bin/python3
