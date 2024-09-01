@@ -14,7 +14,7 @@ sudo rm -rf /opt/offline-update/update/update_*
 sudo mkdir -p /opt/offline-update/update/update_$now
 sudo chown -R ospuser:ospuser /opt
 sudo chown -R ospuser:ospuser /opt/offline-update
-sudo chown -R ospuser:ospuser /opt/offline-update/update_$now
+sudo chown -R ospuser:ospuser /opt/offline-update/update/update_$now
 # generate a sig file with today's date as part of the file name.
 sudo apt-offline set /opt/offline-update/update/update_$now/update_$now.sig --update
 sudo chown -R ospuser:ospuser /opt/offline-update/update/update_$now/update_$now.sig
