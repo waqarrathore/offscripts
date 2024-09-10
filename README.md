@@ -1,4 +1,5 @@
 this collection of bash scripts are for automating to some extent the process of updating a offline/air gapped debian based host utilising the apt-offline utlity.
+prerequisites: folder on the online host call offsigfiles - for staging the update and upgrade sig files from the offline host.
 
 00-init.sh - creates a folder structure into which folders and files are created. (run on both online and offline, only if the structure is not inplace)
 
