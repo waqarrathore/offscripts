@@ -22,6 +22,6 @@ sudo cp /home/ospuser/offsigfiles/update_$now.sig /opt/offline-update/update/upd
 sudo chown -R ospuser:ospuser /opt/offline-update/update/update_$now/update_$now.sig
 # execute the apt-offline command to pull updates in the deb folder
 sudo apt-offline get -d /opt/offline-update/update/update_$now/deb /opt/offline-update/update/update_$now/update_$now.sig
-sudo chown -R ospuser:ospuser /opt/offline-update/update_$now/deb/*
+sudo chown -R ospuser:ospuser /opt/offline-update/update/update_$now/deb/*
 echo 'copy the deb folder into the offline host folder structure and execute the 03-off-imp-repo.sh on the offline host'
 #scp -r /opt/offline-update/update/update_$now/deb svc_mgmt@192.168.70.191:/opt/offline-update/update/update_$now/
