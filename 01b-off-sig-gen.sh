@@ -11,6 +11,5 @@ now=$(date +"%d%m%Y")
 # generate a sig file with today's date as part of the file name.
 apt-offline set /opt/offline-update/update/update_$now/upgrade_update_$now.sig  --upgrade --install-packages linux-image-generic
 echo 'move the sig file in the staging folder offsigfiles on the online server. '
-echo 'Then execute the 02-on-repo-update.sh on the online server'
+echo 'Then execute the 02b-on-upgrade-update.sh on the online server'
 
-# scp /opt/offline-update/update/update_$now/update_$now.sig svc_mgmt@192.168.70.190:$HOME/offsigfiles/
