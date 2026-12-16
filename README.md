@@ -1,3 +1,4 @@
+to be updated
 this collection of bash scripts are for automating to some extent the process of updating a offline/air gapped debian based host utilising the apt-offline utlity.
 
 prerequisites: An online host for pulling updates, a folder on the online host call offsigfiles - for staging the update and upgrade sig files from the offline host, apt-offline utility installed on both hosts.
