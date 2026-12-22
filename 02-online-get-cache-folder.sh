@@ -16,5 +16,6 @@ mkdir -p /opt/offline-update/update/update_$now/
 # copy the sig file from the offline host from a default sig file folder into the actual directory
 cp /home/svc_mgmt/offsigfiles/cache_update_$now.sig /opt/offline-update/update/update_$now/
 # execute the apt-offline command to pull updates in the deb folder
-apt-offline get /opt/offline-update/update/update_$now/cache_update_$now.sig --bundle /opt/offline-update/update/update_$now/cache_$now.zip
+#apt-offline get /opt/offline-update/update/update_$now/cache_update_$now.sig --bundle /opt/offline-update/update/update_$now/cache_$now.zip
+apt-offline get -d /opt/offline-update/update/update_$now/deb /opt/offline-update/update/update_$now/cache_update_$now.sig
 echo 'copy the cache_$now.zip into the offline host folder structure and execute the 03-off-imp-cache.sh on the offline host'

@@ -9,6 +9,6 @@
 # set the date variable used to create date based file and directory names
 now=$(date +"%d%m%Y")
 # generate a sig file with today's date as part of the file name.
-apt-offline set /opt/offline-update/update/update_$now/upgrade_update_$now.sig  --upgrade --install-packages linux-image-generic
+apt-offline set /opt/offline-update/update/update_$now/upgrade_update_$now.sig  --upgrade --upgrade-type dist-upgrade
 echo 'move the sig file in the staging folder offsigfiles on the online server. '
 echo 'Then execute the 05-online-gen-upgrade-bun.sh on the online server'
