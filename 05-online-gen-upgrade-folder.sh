@@ -11,4 +11,4 @@ now=$(date +"%d%m%Y")
 cp /home/svc_mgmt/offsigfiles/upgrade_update_$now.sig /opt/offline-update/update/update_$now/
 # execute the apt-offline command to pull updates in the deb folder
 apt-offline get -d /opt/offline-update/update/update_$now/upgrade /opt/offline-update/update/update_$now/upgrade_update_$now.sig 
-echo 'copy the upgrade_$now.zip into the offline host folder structure and execute the 06-offline-import-upgrade-bun.sh on the offline host'
+echo 'copy the upgrade folder into the offline host folder structure /opt/offline-update/update/update_$now/ and execute the 06-offline-import-upgrade-folder.sh on the offline host'

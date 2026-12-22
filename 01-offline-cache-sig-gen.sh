@@ -15,4 +15,4 @@ mkdir -p /opt/offline-update/update/update_$now
 # generate a sig file with today's date as part of the file name.
 apt-offline set /opt/offline-update/update/update_$now/cache_update_$now.sig --update  --upgrade --upgrade-type dist-upgrade
 echo 'move the sig file in the staging folder offsigfiles on the online server. '
-echo 'Then execute the 02-online-get-cache-bun.sh on the online server'
+echo 'Then execute the  02-online-get-cache-folder.sh on the online server'

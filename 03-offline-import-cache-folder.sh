@@ -10,3 +10,4 @@
 now=$(date +"%d%m%Y")
 # import the update files
 apt-offline install /opt/offline-update/update/update_$now/deb
+echo 'now execute the 04-offline-ugrade-sig-gen.sh script on this host'
